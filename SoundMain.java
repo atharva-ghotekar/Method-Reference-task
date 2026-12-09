@@ -5,11 +5,11 @@ public class SoundMain {
 		
 		Birds b= new Sparrow("Chirpp..");
 		
-		b.mySound1("Chirpp..");
-		b.mySound2("Chirpp..");
-		
+		 b.mySound1("Static Chirpp..");
+		 b.mySound2("Chirip");
+	        
 		Birds p= new  Parrot();
-		p.mySound1("chatter...");
+		p.mySound1("Static chatter...");
 		p.mySound2("chatter");
 		
 		Parrot p1= new Parrot("Chatter..");

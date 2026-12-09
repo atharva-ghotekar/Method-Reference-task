@@ -6,17 +6,17 @@ public class Voice {
 
 	}
 	public Voice(String sound) {
-		System.out.println("Voice: "+sound);	
+		System.out.println("Sound: "+sound);	
 
 	}
 	
 	public static void myVoice1(String myVoice) {
-		System.out.println("Static: "+myVoice);	
+		System.out.println("Sound: "+myVoice);	
 	}
 	
 	
 	public void myVoice2(String myVoice) {
-		System.out.println("Instance: "+myVoice);
+		System.out.println("Sound: "+myVoice);
 	}
 	
 	

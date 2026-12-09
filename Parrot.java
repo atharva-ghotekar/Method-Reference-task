@@ -7,7 +7,7 @@ public class Parrot extends Birds {
 	}
 
 	public Parrot(String sound) {
-		System.out.println("parametrized contuctor....: " + sound);
+		System.out.println("parametrized contuctor: " + sound);
 
 	}
 
